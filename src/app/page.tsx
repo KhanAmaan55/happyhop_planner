@@ -45,7 +45,7 @@ export default function Home() {
       <div className="text-center mb-12 space-y-4 max-w-2xl z-10">
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary font-medium text-sm mb-4">
           <Plane className="w-4 h-4" />
-          AI-Powered Travel Assistant
+          HappyHop Planner
         </div>
         <h1 className="text-4xl md:text-6xl font-bold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-foreground to-foreground/70">
           Discover Your Next Adventure

@@ -56,6 +56,7 @@ export async function generateItinerary(request: TripRequest): Promise<Itinerary
                 "Authorization": `Bearer ${OPENROUTER_API_KEY}`
             },
             body: JSON.stringify({
+                "X-Title": "HappyHop Planner",
                 model: "x-ai/grok-4.1-fast:free",
                 messages: [
                     { role: "system", content: "You are a helpful travel assistant. You respond only in valid JSON." },

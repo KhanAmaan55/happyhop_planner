@@ -47,6 +47,7 @@ export async function POST(request: Request) {
             method: "POST",
             headers: {
                 "Content-Type": "application/json",
+                "X-Title": "HappyHop Planner",
                 "Authorization": `Bearer ${OPENROUTER_API_KEY}`,
             },
             body: JSON.stringify({

@@ -44,7 +44,7 @@ export function ChatInterface({ onSendMessage, isLoading }: ChatInterfaceProps) 
                 <div className="p-4 border-b border-border bg-muted/50 rounded-t-xl">
                     <h3 className="font-semibold flex items-center gap-2">
                         <MessageSquare className="w-4 h-4 text-primary" />
-                        Trip Assistant
+                        HappyHop Assistant
                     </h3>
                     <p className="text-xs text-muted-foreground">
                         Ask to change dates, add stops, or adjust budget.
